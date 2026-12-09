@@ -11,7 +11,7 @@ export default function C3Footer() {
           <div>
             <div className="mb-5">
               <img
-                src="https://media.base44.com/images/public/69e8be0dae7815176efd4da9/86dd63fed_CCCFinalFinalLogo-053.png"
+                src="/img/c3-logo.png"
                 alt="C3 Agency"
                 className="h-10 w-auto brightness-0 invert"
               />

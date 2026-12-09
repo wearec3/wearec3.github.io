@@ -33,7 +33,7 @@ export default function C3Nav() {
           {/* Logo */}
           <Link to="/" className="flex items-center">
             <img
-              src="https://media.base44.com/images/public/69e8be0dae7815176efd4da9/86dd63fed_CCCFinalFinalLogo-053.png"
+              src="/img/c3-logo.png"
               alt="C3 Agency"
               className="h-9 w-auto brightness-0 invert"
             />

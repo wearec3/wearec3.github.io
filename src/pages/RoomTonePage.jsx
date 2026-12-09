@@ -6,7 +6,7 @@ import C3Nav from '../components/C3Nav';
 import C3Footer from '../components/C3Footer';
 import { roomToneShows, roomToneEpisodes } from '../data/roomTone';
 
-const HERO_IMG = 'https://media.base44.com/images/public/69e8be0dae7815176efd4da9/59c1814f79c917153f01e4998849051c_generated_image.png';
+const HERO_IMG = '/img/room-tone-hero.jpg';
 
 /* Three-lobed mark from the Room Tone identity */
 function RoomToneMark({ className = '' }) {

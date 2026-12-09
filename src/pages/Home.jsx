@@ -5,14 +5,14 @@ import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import C3Nav from '../components/C3Nav';
 import C3Footer from '../components/C3Footer';
 
-const HERO_BG = 'https://media.base44.com/images/public/69e8be0dae7815176efd4da9/a301c3dad_generated_image.png';
+const HERO_BG = '/img/home-hero.jpg';
 
 const works = [
   {
     title: 'Positive Voices',
     client: 'D.C. Dept. of Health',
     type: 'Podcast',
-    img: 'https://cdn.prod.website-files.com/6823ec66347018311f01ab08/6827f77fd4058a98f746ce21_PVVV.jpg',
+    img: '/img/positive-voices.jpg',
     link: 'https://www.youtube.com/watch?v=zyqpXE6sZ6k',
     wide: true,
   },
@@ -20,7 +20,7 @@ const works = [
     title: 'Kenny Sharp',
     client: 'Live @ Jack Rose',
     type: 'Music Film',
-    img: 'https://cdn.prod.website-files.com/6823ec66347018311f01ab08/6827f808e5ffb0ed7a8adc37_Screenshot%202025-05-16%20at%2010.44.01%E2%80%AFPM.png',
+    img: '/img/kenny-sharp.jpg',
     link: 'https://www.youtube.com/watch?v=XZsQmCgUf_k',
     wide: false,
   },
@@ -28,7 +28,7 @@ const works = [
     title: 'Unbecoming a Therapist',
     client: 'Independent Creator',
     type: 'Podcast',
-    img: 'https://cdn.prod.website-files.com/6823ec66347018311f01ab08/6827f600b531f7afa0fa73ef_Unbecoming-12.png',
+    img: '/img/unbecoming.jpg',
     link: '#',
     wide: false,
   },
@@ -36,7 +36,7 @@ const works = [
     title: 'Third Places',
     client: 'C3 Original',
     type: 'Music Series',
-    img: 'https://cdn.prod.website-files.com/6823ec66347018311f01ab08/6827f6fab8a0ff5b5b951c49_Screenshot%202025-05-16%20at%2010.39.43%E2%80%AFPM.png',
+    img: '/img/like-water.jpg',
     link: '#',
     wide: true,
   },
