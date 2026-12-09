@@ -11,7 +11,7 @@ npm run dev
 
 ## Deploy
 
-Every push to `main` builds and publishes the site through `.github/workflows/deploy.yml`. `public/CNAME` pins the custom domain to `wearec3.com`.
+Every push to `main` builds and publishes the site through `.github/workflows/deploy.yml`. `public/CNAME` pins the custom domain to `www.wearec3.com` (`wearec3.com` forwards to it).
 
 ## Contact form
 
